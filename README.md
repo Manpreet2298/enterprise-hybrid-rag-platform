@@ -4,13 +4,6 @@ A production-oriented **Hybrid Retrieval-Augmented Generation (RAG) platform** f
 
 This project demonstrates how to build a scalable internal AI assistant where each department maintains its own document knowledge base while users query through a unified chat experience.
 
-It is designed to be strong enough for:
-
-- **portfolio and resume showcase**
-- **public GitHub presentation**
-- **enterprise RAG reference architecture**
-- **local development and cloud deployment experiments**
-
 ## Why this project stands out
 
 This platform combines practical LLM application engineering with production-minded system design:
@@ -28,17 +21,6 @@ This platform combines practical LLM application engineering with production-min
 - Starter GitHub Actions CI/CD workflow
 - Sample monitoring assets for Prometheus and Grafana
 
-## Resume-Friendly Project Summary
-
-If you are linking this repository from a resume, portfolio, or LinkedIn, this project highlights experience in:
-
-- **Generative AI / LLM application development**
-- **RAG pipeline design and document ingestion workflows**
-- **Vector databases and semantic retrieval**
-- **FastAPI microservice development**
-- **React frontend integration for AI products**
-- **Cloud-native deployment with Docker and Kubernetes**
-- **Production engineering concerns such as caching, observability, and CI/CD**
 
 ## Core Workflow
 
@@ -59,12 +41,7 @@ If you are linking this repository from a resume, portfolio, or LinkedIn, this p
 
 ## Architecture Overview
 
-```text
-Admin: folder + rag_name -> parse -> chunk -> Azure OpenAI embeddings -> Qdrant collection
-User: department + query -> Qdrant RAG + Wiki connector -> fusion/rank -> Azure GPT -> answer + citations
-```
-
-For more implementation detail, see [docs/architecture.md](docs/architecture.md).
+<img width="1536" height="1024" alt="CustomRAGArchitecture" src="https://github.com/user-attachments/assets/f3ad64aa-96f3-4462-ac8c-8a091a8b204a" />
 
 ## Tech Stack
 
@@ -84,6 +61,18 @@ For more implementation detail, see [docs/architecture.md](docs/architecture.md)
 - Kubernetes manifests
 - GitHub Actions workflow
 - Prometheus + Grafana sample configuration
+
+### Architecture
+
+
+
+
+### Demo Video
+
+
+https://github.com/user-attachments/assets/90e6bc29-f713-4095-af47-1766eb23d231
+
+
 
 ## Repository Structure
 
@@ -133,8 +122,6 @@ Key settings include:
 - `REDIS_URL`
 - `WIKI_BASE_URL`
 - `WIKI_API_TOKEN`
-
-> **Important:** The application will not be fully functional without valid Azure OpenAI configuration. Keep real credentials out of Git and use `.env.example` only as a template.
 
 ## Quick Start with Docker Compose
 
@@ -193,55 +180,3 @@ curl -X POST http://localhost:8000/api/chat \
   -H "Content-Type: application/json" \
   -d '{"department":"HR","query":"What is the leave policy?","top_k":5}'
 ```
-
-## Suggested Use Cases
-
-- Internal enterprise knowledge assistant
-- Department-wise policy and process search
-- HR, Finance, IT, Legal, or Operations document Q&A
-- Starter template for enterprise GenAI solutions
-- Portfolio project demonstrating end-to-end AI product engineering
-
-## Current Capabilities and Limitations
-
-Current state of the repository:
-
-- document ingestion is script-driven
-- frontend-based document upload is not implemented yet
-- authentication and role-based access control are not implemented yet
-- external wiki integration depends on environment configuration
-- sample documents are for demonstration and local experimentation
-
-## Notes for Public GitHub Publishing
-
-When publishing this project publicly:
-
-- keep secrets and real credentials out of `.env`
-- use `.env.example` as the configuration template
-- avoid committing proprietary enterprise documents
-- replace any private sample content with safe demo material
-- add screenshots, architecture diagrams, or demo GIFs for stronger portfolio impact
-- add a license file before broad public reuse
-
-## Future Enhancements
-
-Potential improvements you can mention in interviews or extend later:
-
-- authentication and role-based access control
-- document upload UI from the frontend
-- streaming responses in chat
-- evaluation dashboards for answer quality
-- multi-tenant access control and audit logging
-- support for additional enterprise knowledge connectors
-
-## Project Status
-
-This repository is currently best suited as a:
-
-- portfolio / resume project
-- enterprise RAG reference implementation
-- local development and deployment-learning project
-
-## License
-
-No license file is included yet. If you plan to make this repository public, add a license such as MIT, Apache-2.0, or another license that matches how you want others to use the project.
