@@ -1,0 +1,84 @@
+docker --version
+docker compose version
+
+build project:
+cd D:\RAG
+docker compose build
+
+Rebuild after Dockerfile or dependency changes:
+docker compose build --no-cache
+
+Rebuild only backend:
+docker compose build backend
+
+Rebuild only frontend:
+docker compose build frontend
+
+Start all services:
+docker compose up -d
+
+Start in foreground:
+docker compose up
+
+Verify Services
+docker compose ps
+
+Stop containers:
+docker compose down
+
+Restart container:
+docker compose restart
+
+Stop and remove volumes:
+docker compose down -v
+
+Remove dangling images:
+docker image prune -a
+
+Remove everything unused
+docker system prune -a
+
+
+
+Daily commands:
+cd D:\RAG
+
+docker compose up -d
+
+docker compose ps
+
+docker compose logs -f backend
+
+docker compose exec backend python -m scripts.create_rag --folder /app/sample_docs/HR_docs --rag_name HR_RAG --department HR
+
+docker compose restart backend
+
+docker compose down
+
+Live backend logs:
+docker compose logs -f backend
+
+Frontend Logs:
+docker compose logs -f frontend
+
+Qdrant Logs:
+docker compose logs -f qdrant
+
+Execute Commands Inside Backend Container
+example: docker compose exec backend sh
+
+Create / Update RAG
+docker compose exec backend python -m scripts.create_rag  --folder /app/sample_docs/HR_docs  --rag_name HR_RAG --department HR
+
+backend:
+http://localhost:8000/health
+
+frontend:
+http://localhost:5173
+
+Qdrant:
+http://localhost:6333
+
+Qdrant collections:
+curl http://localhost:6333/collections
+

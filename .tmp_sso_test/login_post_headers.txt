@@ -1,0 +1,17 @@
+HTTP/1.1 400 Bad Request
+Date: Sat, 04 Jul 2026 11:55:41 GMT
+Content-Type: text/html;charset=utf-8
+Content-Length: 2058
+Connection: keep-alive
+Set-Cookie: AWSALB=G8Czwq+rBB0a4Vv5EUrvID+56L7Q628m+uqU2GOabifJtXa65P7twMt6/TvADTLtpK5n2dwDH0IdoGLf3I+PTKRsCU8ozt99hiE2umCihav2rXGB1Irgvga3t5IK; Expires=Sat, 11 Jul 2026 11:55:41 GMT; Path=/
+Set-Cookie: AWSALBCORS=G8Czwq+rBB0a4Vv5EUrvID+56L7Q628m+uqU2GOabifJtXa65P7twMt6/TvADTLtpK5n2dwDH0IdoGLf3I+PTKRsCU8ozt99hiE2umCihav2rXGB1Irgvga3t5IK; Expires=Sat, 11 Jul 2026 11:55:41 GMT; Path=/; SameSite=None; Secure
+Cache-Control: no-store, must-revalidate, max-age=0
+X-XSS-Protection: 1; mode=block
+X-Frame-Options: SAMEORIGIN
+Referrer-Policy: no-referrer
+Content-Security-Policy: frame-src 'self'; frame-ancestors 'self'; object-src 'none';
+X-Robots-Tag: none
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+X-Content-Type-Options: nosniff
+Content-Language: en
+

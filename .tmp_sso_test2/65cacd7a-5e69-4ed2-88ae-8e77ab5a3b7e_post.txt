@@ -1,0 +1,16 @@
+HTTP/1.1 302 Found
+Date: Sat, 04 Jul 2026 11:56:10 GMT
+Content-Length: 0
+Connection: keep-alive
+Set-Cookie: AWSALB=cnnMzc4yJy682Fd32cJjeyBNUPmHJpRnX/EiL0eNyTbTKXJgVErJoOOqNIQN2Vkt4DkC2HKQANpGLtaZff/fuDq7ECimbi+cCRT9hR8m58ywx8sAnMcZrtRaXlsF; Expires=Sat, 11 Jul 2026 11:56:10 GMT; Path=/
+Set-Cookie: AWSALBCORS=cnnMzc4yJy682Fd32cJjeyBNUPmHJpRnX/EiL0eNyTbTKXJgVErJoOOqNIQN2Vkt4DkC2HKQANpGLtaZff/fuDq7ECimbi+cCRT9hR8m58ywx8sAnMcZrtRaXlsF; Expires=Sat, 11 Jul 2026 11:56:10 GMT; Path=/; SameSite=None; Secure
+Cache-Control: no-store, must-revalidate, max-age=0
+X-XSS-Protection: 1; mode=block
+Location: https://auth.serviceglobal.com/auth/realms/master/login-actions/authenticate?execution=52f0e381-f25b-40dc-b952-c1abd4a1188a&client_id=xwiki&tab_id=KaB5lNcMV1E
+X-Frame-Options: SAMEORIGIN
+Referrer-Policy: no-referrer
+Content-Security-Policy: frame-src 'self'; frame-ancestors 'self'; object-src 'none';
+X-Robots-Tag: none
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+X-Content-Type-Options: nosniff
+

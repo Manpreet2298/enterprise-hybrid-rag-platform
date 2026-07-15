@@ -1,0 +1,32 @@
+{
+  "files": {
+    "LeavePolicy.txt": "6ac11becd39a88f78f6f75d7f26dec2e7da113efb3e4738dde75b5432ad27625",
+    "MaternityLeavePolicy.txt": "6459f305f02753004aefad18fd2ff624d442737d5ccd8001f02fe5c0a3231d23"
+  },
+  "versions": [
+    {
+      "rag_name": "HR_RAG",
+      "department": "HR",
+      "upload_date": "2026-07-03T08:27:36.405764+00:00",
+      "file_count": 1
+    },
+    {
+      "rag_name": "HR_RAG",
+      "department": "HR",
+      "upload_date": "2026-07-03T10:43:05.206103+00:00",
+      "file_count": 1
+    },
+    {
+      "rag_name": "HR_RAG",
+      "department": "HR",
+      "upload_date": "2026-07-03T10:45:55.268808+00:00",
+      "file_count": 1
+    },
+    {
+      "rag_name": "HR_RAG",
+      "department": "HR",
+      "upload_date": "2026-07-03T10:54:12.188467+00:00",
+      "file_count": 2
+    }
+  ]
+}

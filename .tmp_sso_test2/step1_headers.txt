@@ -1,0 +1,9 @@
+HTTP/1.1 302 
+Date: Sat, 04 Jul 2026 11:56:03 GMT
+Content-Length: 0
+Connection: keep-alive
+Content-Script-Type: text/javascript
+Set-Cookie: JSESSIONID=3342EB080B8B6E9F83D1A524B8919D4B; Path=/; HttpOnly
+Location: https://auth.serviceglobal.com/auth/realms/master/protocol/openid-connect/auth?scope=openid+profile+email&claims=%7B%22id_token%22%3A%7B%22xwiki_instance_id%22%3Anull%7D%2C%22userinfo%22%3A%7B%22sub%22%3Anull%2C%22auth_time%22%3Anull%2C%22iss%22%3Anull%2C%22name%22%3Anull%2C%22preferred_username%22%3Anull%2C%22xwiki_groups%22%3Anull%2C%22given_name%22%3Anull%2C%22family_name%22%3Anull%2C%22email%22%3Anull%7D%7D&response_type=code&redirect_uri=https%3A%2F%2Fwiki.serviceglobal.com%3A443%2Foidc%2Fauthenticator%2Fcallback&state=gm1RWYKYSeOnaFUQSNyVkIDWJncmALnLuLOam1v90yU&client_id=xwiki
+Content-Language: en
+

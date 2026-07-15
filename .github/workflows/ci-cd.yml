@@ -1,0 +1,54 @@
+name: build-test-deploy
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+env:
+  ACR_NAME: ${{ secrets.ACR_NAME }}
+  AKS_CLUSTER: ${{ secrets.AKS_CLUSTER }}
+  AKS_RESOURCE_GROUP: ${{ secrets.AKS_RESOURCE_GROUP }}
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: pip install -r backend/requirements.txt
+      - run: cd backend && pytest
+      - uses: actions/setup-node@v4
+        with: { node-version: '20' }
+      - run: cd frontend && npm install && npm run build
+
+  docker:
+    needs: test
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: azure/login@v2
+        with:
+          creds: ${{ secrets.AZURE_CREDENTIALS }}
+      - run: az acr login --name $ACR_NAME
+      - run: |
+          docker build -t $ACR_NAME.azurecr.io/rag-backend:${{ github.sha }} backend
+          docker build -t $ACR_NAME.azurecr.io/rag-frontend:${{ github.sha }} frontend
+          docker push $ACR_NAME.azurecr.io/rag-backend:${{ github.sha }}
+          docker push $ACR_NAME.azurecr.io/rag-frontend:${{ github.sha }}
+
+  deploy:
+    needs: docker
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: azure/login@v2
+        with:
+          creds: ${{ secrets.AZURE_CREDENTIALS }}
+      - run: az aks get-credentials -g $AKS_RESOURCE_GROUP -n $AKS_CLUSTER --overwrite-existing
+      - run: |
+          kubectl set image deployment/rag-backend backend=$ACR_NAME.azurecr.io/rag-backend:${{ github.sha }} -n rag || true
+          kubectl set image deployment/rag-frontend frontend=$ACR_NAME.azurecr.io/rag-frontend:${{ github.sha }} -n rag || true

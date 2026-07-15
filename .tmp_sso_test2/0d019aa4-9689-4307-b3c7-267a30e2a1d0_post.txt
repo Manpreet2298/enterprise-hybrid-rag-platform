@@ -1,0 +1,17 @@
+HTTP/1.1 200 OK
+Date: Sat, 04 Jul 2026 11:56:06 GMT
+Content-Type: text/html;charset=utf-8
+Content-Length: 5385
+Connection: keep-alive
+Set-Cookie: AWSALB=Z2LWCXTsLGCBTtDsnFRGO4v6XCdr4teo297TB+Hk/k9hAzCbQp7PUba5HfnA4+lY9CvL4zigQvD6ZOS97Iwbs7eVnbX53CzjLu7D5JJTtAfWrccbkNC+APMkrpH5; Expires=Sat, 11 Jul 2026 11:56:06 GMT; Path=/
+Set-Cookie: AWSALBCORS=Z2LWCXTsLGCBTtDsnFRGO4v6XCdr4teo297TB+Hk/k9hAzCbQp7PUba5HfnA4+lY9CvL4zigQvD6ZOS97Iwbs7eVnbX53CzjLu7D5JJTtAfWrccbkNC+APMkrpH5; Expires=Sat, 11 Jul 2026 11:56:06 GMT; Path=/; SameSite=None; Secure
+Cache-Control: no-store, must-revalidate, max-age=0
+X-XSS-Protection: 1; mode=block
+X-Frame-Options: SAMEORIGIN
+Referrer-Policy: no-referrer
+Content-Security-Policy: frame-src 'self'; frame-ancestors 'self'; object-src 'none';
+X-Robots-Tag: none
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+X-Content-Type-Options: nosniff
+Content-Language: en
+
